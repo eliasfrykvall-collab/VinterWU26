@@ -1,1 +1,36 @@
-/* Här skrivs all din CSS */
+.big-grid{
+    display: grid;
+    height: 100vh;
+    grid-template-rows: 15% 1fr 15% ;
+    grid-template-columns: 1fr 15% ;
+    grid-template-areas:
+     "hd nv"
+     "mn as"
+     "ft as";
+
+}
+#hd{
+    background-color: aqua;
+    grid-area:"hd";
+}
+
+#nv{
+    background-color: rgb(226, 220, 43);
+    grid-area:"nv";
+}
+
+#as{
+    background-color: rgb(43, 214, 226);
+    grid-area:"as";
+}
+
+#mn{
+    background-color: rgb(226, 43, 189);
+    grid-area:"mn";
+}
+
+#ft{
+    background-color: rgb(43, 226, 64);
+    grid-area:"ft";
+}
+
