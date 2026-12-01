@@ -1,36 +1,87 @@
 .big-grid{
     display: grid;
     height: 100vh;
-    grid-template-rows: 15% 1fr 15% ;
-    grid-template-columns: 1fr 15% ;
+    grid-template-rows: 15% 70% 15% ;
+    grid-template-columns: 85% 15% ;
     grid-template-areas:
-     "hd nv"
-     "mn as"
-     "ft as";
+     'hd nv'
+     'mn as'
+     'ft as';
 
 }
-#hd{
+header{
     background-color: aqua;
-    grid-area:"hd";
+    grid-area: hd;
 }
 
-#nv{
+nav{
     background-color: rgb(226, 220, 43);
-    grid-area:"nv";
+    grid-area: nv;
 }
 
-#as{
+aside{
     background-color: rgb(43, 214, 226);
-    grid-area:"as";
+    grid-area: as;
 }
 
-#mn{
+main{
     background-color: rgb(226, 43, 189);
-    grid-area:"mn";
+    grid-area: mn;
 }
 
-#ft{
+footer{
     background-color: rgb(43, 226, 64);
-    grid-area:"ft";
+    grid-area: ft;
+}
+
+body{
+    background: rgb(27,27,27);
+}
+.card-image{
+    margin: bottom 15px;
+    height: 170px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+    min-width: 10%;
+}
+.card p {
+    padding:10px
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    margin:10px;
+    flex-wrap;
+    
+}
+
+.card{
+    background:white;
+    width:270px;
+    border-radius: 15px;
+    margin: 10px
+}
+
+.car-1{
+    background-image:url(../img/nudlessss.jpg) ;
+
+}
+
+.card a {
+    background-color:black ;
+    color:white;
+    display:block;
+    padding: 15px 20px;
+    text-align: center;
+    margin: 20px 50px 
+}
+.card:hover{
+    background-color: hotpink;
+    color:white;
+    cursor:pointer;
+    transform: scale(1.03);
+    transition: all 1s ease;
+
 }
 
