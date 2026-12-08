@@ -1,17 +1,37 @@
+@font-face {
+    font-family: "Palace Athene";
+    src: url("../fonts/palace.ttf") format("truetype");
+    src: url("../fonts/Palace\ Athene\ Demo.otf") format("otf");
+}
+
+:root {
+    --background-color: rgb(10, 25, 102);
+    --card-background-color: rgb(226, 43, 189);
+    --card-trandsform-color: rgb(226, 43, 189);
+    --text-trandsform-color: rgb(226, 43, 189);
+    --titel-color: rgb(255, 91, 46);
+}
 .big-grid{
     display: grid;
     height: 100vh;
-    grid-template-rows: 15% 70% 15% ;
+    grid-template-rows: 15% 70% 70% 15% ;
     grid-template-columns: 85% 15% ;
     grid-template-areas:
      'hd nv'
+     'mn as'
      'mn as'
      'ft as';
 
 }
 header{
-    background-color: aqua;
     grid-area: hd;
+}
+
+header p{
+    font-size: 50px;
+    text-align: center;
+    font-family: "Palace Athene", serif;
+    color: var(--titel-color);
 }
 
 nav{
@@ -25,7 +45,7 @@ aside{
 }
 
 main{
-    background-color: rgb(226, 43, 189);
+    background-color: var(--background-color);
     grid-area: mn;
 }
 
@@ -35,7 +55,7 @@ footer{
 }
 
 body{
-    background: rgb(27,27,27);
+    background: var(--background-color)
 }
 .card-image{
     margin: bottom 15px;
@@ -52,25 +72,48 @@ body{
     display: flex;
     justify-content: center;
     margin:10px;
-    flex-wrap;
+    flex-wrap:wrap
     
+}
+.card h2 {
+    text-align: center;
 }
 
 .card{
-    background:white;
-    width:270px;
+    background:rgb(255, 63, 111);
+    width:23%;
     border-radius: 15px;
     margin: 10px
 }
 
 .car-1{
     background-image:url(../img/nudlessss.jpg) ;
-
+}
+.car-2{
+    background-image:url(../img/nudlessss.jpg) ;
+}
+.car-3{
+    background-image:url(../img/nudlessss.jpg) ;
+}
+.car-4{
+    background-image:url(../img/nudlessss.jpg) ;
+}
+.car-5{
+    background-image:url(../img/nudlessss.jpg) ;
+}
+.car-6{
+    background-image:url(../img/nudlessss.jpg) ;
+}
+.car-7{
+    background-image:url(../img/nudlessss.jpg) ;
+}
+.car-8{
+    background-image:url(../img/nudlessss.jpg) ;
 }
 
 .card a {
     background-color:black ;
-    color:white;
+    color:rgb(255, 255, 255);
     display:block;
     padding: 15px 20px;
     text-align: center;
