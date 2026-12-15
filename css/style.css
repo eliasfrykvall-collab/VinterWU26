@@ -14,17 +14,18 @@
 .big-grid{
     display: grid;
     height: 100vh;
-    grid-template-rows: 15% 70% 70% 15% ;
+    grid-template-rows: 15% 55% 55% 15% ;
     grid-template-columns: 85% 15% ;
     grid-template-areas:
      'hd nv'
      'mn as'
      'mn as'
-     'ft as';
-
+     'ft ft';
 }
 header{
     grid-area: hd;
+    background-color: var(--background-color);
+
 }
 
 header p{
@@ -34,34 +35,91 @@ header p{
     color: var(--titel-color);
 }
 
+#Gimi{
+    font-size: medium;
+    color: var(--card-background-color);
+    position:absolute;
+    top:0;
+    left:0;
+    margin:0;
+    padding: 5px 15px;
+    z-index: 1;
+    position:fixed;
+    background-color: var(--background-color);
+    height: auto;
+    border-radius: 0px 0px 20px 0px;
+
+}
+
 nav{
-    background-color: rgb(226, 220, 43);
     grid-area: nv;
+    position:fixed;
+    top:0;
+    right:0;
+    width:13.5vw;
 }
 
 aside{
-    background-color: rgb(43, 214, 226);
     grid-area: as;
+}
+
+aside img{
+    width: 15vw;
+    height: 104vh;
 }
 
 main{
     background-color: var(--background-color);
     grid-area: mn;
+    padding:20px 20px 20px px;
+}
+
+.howmain img{
+    padding: 0px 0px 0px 150px;
+}
+
+.howmain p{
+    position:absolute;
+    top:56%;
+    right:50%;
+    font-size: 30px;
+    font-family: "Palace Athene", serif;
+    color: var(--titel-color);
 }
 
 footer{
-    background-color: rgb(43, 226, 64);
+    background-color: var(--titel-color);
     grid-area: ft;
+    display:flex;
+    justify-content: space-evenly;
+    align-items:center
+}
+
+footer a{
+    font-size: 40px;
+    text-align: center;
+    font-family: "Palace Athene", serif;
+    color: var(--background-color);
+    text-decoration: none;
+    transition-duration: 0.3s;
+}
+
+footer a:hover{
+    color:var(--titel-color);
+    background-color: var(--background-color);
+    border-radius: 10px;
 }
 
 body{
-    background: var(--background-color)
+    background: var(--background-color);
+    width: 100vw;
+    overflow-x: hidden;
 }
 .card-image{
-    margin: bottom 15px;
-    height: 170px;
+    margin: top 15px;
+    height: 200px;
     background-size: cover;
-    border-radius: 15px 15px 0 0;
+    border-radius: 15px 15px 15px 15px;
     min-width: 10%;
 }
 .card p {
@@ -80,52 +138,67 @@ body{
 }
 
 .card{
-    background:rgb(255, 63, 111);
+    background:var(--titel-color);
     width:23%;
     border-radius: 15px;
     margin: 10px;
     height: 150%;
+    max-height: 150%;
+    transition: all 0.4s ease;
+    text-decoration: none;
 }
+
+.cardabt{
+    background:var(--titel-color);
+    width:46%;
+    border-radius: 15px;
+    margin: 10px;
+    height: 50vh;
+    max-height: 50vh;
+    transition: all 0.4s ease;
+    text-decoration: none;
+}
+
+.john{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKhgeZ4bsNAUficOOXR8dD5uBQ6XAhYV7C04-2padEwoYjqKcuCHxpPLc&s=10);
+
+}
+
+.tim{
+    background-image: url(/img/timcheese.png);
+}
+    
 
 .car-1{
-    background-image:url(../img/nudlessss.jpg) ;
+    background-image:url(https://assets.icanet.se/images/cs_srgb,c_lpad,q_auto,f_auto,w_350,h_350,dpr_1/v1668872967/yxxbyk53bf5pjevnt4bu/nudlar-kryddstark-85g-samyang-1003167);
 }
 .car-2{
-    background-image:url(../img/nudlessss.jpg) ;
+    background-image:url(https://assets.icanet.se/images/cs_srgb,c_lpad,q_auto,f_auto,w_350,h_350,dpr_1/v1668863273/ny17wpkmrqqgjtlfooqh/nudlar-oriental-85g-samyang-1003161) ;
 }
 .car-3{
-    background-image:url(../img/nudlessss.jpg) ;
+    background-image:url(https://assets.icanet.se/images/cs_srgb,c_lpad,q_auto,f_auto,w_350,h_350,dpr_1/v1668800663/apba8wxepznpfjmzipkd/nudlar-kycklingsmak-85g-samyang-1003165) ;
 }
 .car-4{
-    background-image:url(../img/nudlessss.jpg) ;
+    background-image:url(https://assets.icanet.se/images/cs_srgb,c_lpad,q_auto,f_auto,w_350,h_350,dpr_1/v1668849604/jztbkdnvf5j8mo8pa3mm/nudlar-champinjonsmak-85g-samyang-1003166) ;
 }
 .car-5{
-    background-image:url(../img/nudlessss.jpg) ;
+    background-image:url(https://assets.icanet.se/images/cs_srgb,c_lpad,q_auto,f_auto,w_350,h_350,dpr_1/v1668847497/j3tgo7tdeokbinf76sli/nudlar-biff-85g-samyang-1003163) ;
 }
-.car-6{
-    background-image:url(../img/nudlessss.jpg) ;
-}
-.car-7{
-    background-image:url(../img/nudlessss.jpg) ;
-}
-.car-8{
-    background-image:url(../img/nudlessss.jpg) ;
-}
-
 .card a {
     background-color:black ;
     color:rgb(255, 255, 255);
     display:block;
     padding: 15px 20px;
     text-align: center;
-    margin: 20px 50px 
+    margin: 20px 50px;
+    text-decoration: none;
 }
 .card:hover{
     background-color: hotpink;
     color:white;
     cursor:pointer;
     transform: scale(1.03);
-    transition: all 1s ease;
+    
 }
 
 .dropdown {
@@ -140,9 +213,28 @@ body{
     left: 0;
     width: 100%;
     background: white;
-    z-index: 10;
+    
     transition: max-height 0.4s ease-out
 }
+button{
+    width: 100%;
+    height: 40px;
+    display:block;
+    border-radius: 0px 0px 0px 20px ;
+}
+
+button img{
+    display:block;
+    height:100%;
+    width:auto;
+    margin: 0 auto;
+    transition: transform 0.2s ease;
+}
+
+.dropdown:hover button img{
+    transform: rotate(90deg)
+}
+
 
 
 .dropdown-content a {
@@ -150,12 +242,17 @@ body{
     padding:10px;
     color: black;
     text-decoration: none;
+    top: 100%;
+    
 }
 
 .dropdown-content a:hover {
-    background:white
+    background:var(--titel-color);
+    color: white;
 }
 
 .dropdown:hover .dropdown-content {
     max-height: 200px;
+    border-radius: 10px;
 }
+
